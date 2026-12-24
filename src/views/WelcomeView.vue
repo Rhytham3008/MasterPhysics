@@ -90,13 +90,13 @@ const ttlLabel = computed(() => formatVaultTtl(ttlMs.value));
 const bouncedFrom = computed(() => String(route.query.next || ""));
 
 const heading = computed(() =>
-  bouncedFrom.value ? "No account in this browser" : "Sign in to Gupt",
+  bouncedFrom.value ? "No account in this browser" : "Sign in to MasterPhysics28",
 );
 
 const subheading = computed(() =>
   bouncedFrom.value
-    ? "Restore the account this browser had. Nothing is sent under a throwaway identity."
-    : "A secret you already know, a PIN, and how long this device may remember you.",
+    ? "Your Physics Companion by Atul Bijarnia Sir."
+    : "The One Website to Creack Physics@28.",
 );
 
 const promises = [
